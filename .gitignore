@@ -1,0 +1,12 @@
+.env
+
+# Ignore Python virtual environments
+.venv/
+venv/
+
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+
+# Local build
+build/
